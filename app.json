@@ -1,0 +1,125 @@
+{
+  "id": "defibrilatorul",
+  "name": "DEFIBRILATORUL",
+  "tagline": "cel mai apropiat defibrilator",
+  "singular": "Defibrilator",
+  "icon": "❤️",
+  "color": "#c62828",
+  "data": "https://chiuta.ro/vatra-date/defibrilatorul/",
+  "tag": "vatra-defibrilatorul",
+  "version": "0.2.1",
+  "fields": {
+    "defibrillator:location": "Unde se află",
+    "indoor": "În interior",
+    "level": "Etaj",
+    "opening_hours": "Program",
+    "access": "Acces",
+    "operator": "Operator",
+    "phone": "Telefon"
+  },
+  "reports": {
+    "ok": "✅ Este acolo",
+    "missing": "❌ Nu l-am găsit",
+    "locked": "🔒 Inaccesibil"
+  },
+  "bad": [],
+  "filters": [
+    {
+      "id": "h24",
+      "tag": "opening_hours",
+      "value": "24/7",
+      "label": "Non-stop"
+    }
+  ],
+  "notice": "Om inconștient care nu respiră normal? Sună ÎNTÂI la 112 și începe compresiile. Trimite pe altcineva după defibrilator.",
+  "i18n": {
+    "en": {
+      "tagline": "the nearest defibrillator",
+      "singular": "Defibrillator",
+      "fields": {
+        "defibrillator:location": "Where it is",
+        "indoor": "Indoors",
+        "level": "Floor",
+        "opening_hours": "Hours",
+        "access": "Access",
+        "operator": "Operator",
+        "phone": "Phone"
+      },
+      "reports": {
+        "ok": "✅ It is there",
+        "missing": "❌ Not found",
+        "locked": "🔒 Not accessible"
+      },
+      "filters": {
+        "h24": "24/7"
+      },
+      "notice": "Unconscious and not breathing normally? Call 112 FIRST and start chest compressions. Send someone else for the defibrillator."
+    },
+    "hu": {
+      "tagline": "a legközelebbi defibrillátor",
+      "singular": "Defibrillátor",
+      "fields": {
+        "defibrillator:location": "Hol található",
+        "indoor": "Beltéri",
+        "level": "Szint",
+        "opening_hours": "Nyitvatartás",
+        "access": "Hozzáférés",
+        "operator": "Üzemeltető",
+        "phone": "Telefon"
+      },
+      "reports": {
+        "ok": "✅ Ott van",
+        "missing": "❌ Nem találtam",
+        "locked": "🔒 Nem hozzáférhető"
+      },
+      "filters": {
+        "h24": "Éjjel-nappal"
+      },
+      "notice": "Eszméletlen és nem lélegzik rendesen? ELŐSZÖR hívd a 112-t, és kezdd a mellkaskompressziót. A defibrillátorért küldj mást."
+    },
+    "de": {
+      "tagline": "der nächste Defibrillator",
+      "singular": "Defibrillator",
+      "fields": {
+        "defibrillator:location": "Standort",
+        "indoor": "Innen",
+        "level": "Stockwerk",
+        "opening_hours": "Öffnungszeiten",
+        "access": "Zugang",
+        "operator": "Betreiber",
+        "phone": "Telefon"
+      },
+      "reports": {
+        "ok": "✅ Ist vorhanden",
+        "missing": "❌ Nicht gefunden",
+        "locked": "🔒 Nicht zugänglich"
+      },
+      "filters": {
+        "h24": "Rund um die Uhr"
+      },
+      "notice": "Bewusstlos und keine normale Atmung? ZUERST 112 anrufen und mit der Herzdruckmassage beginnen. Schicke jemand anderen zum Defibrillator."
+    },
+    "fr": {
+      "tagline": "le défibrillateur le plus proche",
+      "singular": "Défibrillateur",
+      "fields": {
+        "defibrillator:location": "Emplacement",
+        "indoor": "En intérieur",
+        "level": "Étage",
+        "opening_hours": "Horaires",
+        "access": "Accès",
+        "operator": "Exploitant",
+        "phone": "Téléphone"
+      },
+      "reports": {
+        "ok": "✅ Il est là",
+        "missing": "❌ Introuvable",
+        "locked": "🔒 Inaccessible"
+      },
+      "filters": {
+        "h24": "24 h/24"
+      },
+      "notice": "Inconscient et ne respire pas normalement ? Appelez D’ABORD le 112 et commencez les compressions. Envoyez quelqu’un d’autre chercher le défibrillateur."
+    }
+  }
+}
