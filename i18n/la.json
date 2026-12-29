@@ -1,0 +1,48 @@
+{
+ "tagline": "defibrillatorium proximum",
+ "singular": "Defibrillatorium",
+ "fields": {
+  "defibrillator:location": "Ubi sit",
+  "indoor": "Intra tectum",
+  "level": "Tabulatum",
+  "opening_hours": "Horae",
+  "access": "Aditus",
+  "operator": "Curator",
+  "phone": "Telephonum"
+ },
+ "reports": {
+  "ok": "✅ Adest",
+  "missing": "❌ Non inventum",
+  "locked": "🔒 Adiri non potest"
+ },
+ "landing": {
+  "headline": "Ubi est defibrillatorium proximum?",
+  "lead": "Defibrillatoria publica Romaniae quae OpenStreetMap novit. Pauca adhuc in tabula sunt: adiuva ut addantur.",
+  "cards": [
+   [
+    "❤️",
+    "Totam patriam perquirit",
+    "Si nihil prope est, “Proximum” longius quaerit et intervallum ostendit."
+   ],
+   [
+    "📍",
+    "Ubi accurate",
+    "Tabulatum, intra tectum, horae et aditus, ubi data exstant."
+   ]
+  ],
+  "faq": [
+   [
+    "Estne index completus?",
+    "Minime. Tantum continet quae in tabulam relata sunt. Numquam eo utere loco vocationis ad 112, ubi operator te ducit."
+   ],
+   [
+    "Unum novi quod deest.",
+    "Adde id in applicatione aut, quod melius est, directe in OpenStreetMap cum emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Homo sensu carens nec normaliter spirans? PRIMUM voca 112 et compressiones pectoris incipe. Alium mitte ad defibrillatorium.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

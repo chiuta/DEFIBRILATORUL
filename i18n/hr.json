@@ -1,0 +1,48 @@
+{
+ "tagline": "najbliži defibrilator",
+ "singular": "Defibrilator",
+ "fields": {
+  "defibrillator:location": "Gdje se nalazi",
+  "indoor": "U zatvorenom",
+  "level": "Kat",
+  "opening_hours": "Radno vrijeme",
+  "access": "Pristup",
+  "operator": "Upravitelj",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Tu je",
+  "missing": "❌ Nije pronađen",
+  "locked": "🔒 Nedostupan"
+ },
+ "landing": {
+  "headline": "Gdje je najbliži defibrilator?",
+  "lead": "Javni defibrilatori u Rumunjskoj poznati OpenStreetMapu. Na karti ih je još malo: pomozi ih dodati.",
+  "cards": [
+   [
+    "❤️",
+    "Pretražuje cijelu zemlju",
+    "Ako ništa nije blizu, „Najbliže” traži dalje i pokazuje udaljenost."
+   ],
+   [
+    "📍",
+    "Točno gdje",
+    "Kat, unutrašnjost, radno vrijeme i pristup, ako ti podaci postoje."
+   ]
+  ],
+  "faq": [
+   [
+    "Je li popis potpun?",
+    "Ne. Sadrži samo ono što je ucrtano. Nikad ga ne koristi umjesto poziva na 112, gdje te dispečer vodi."
+   ],
+   [
+    "Znam za jedan koji nedostaje.",
+    "Dodaj ga u aplikaciji ili, još bolje, izravno u OpenStreetMap s oznakom emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Osoba bez svijesti i ne diše normalno? PRVO nazovi 112 i počni s kompresijama prsnog koša. Po defibrilator pošalji nekog drugog.",
+ "filters": {
+  "h24": "0–24"
+ }
+}

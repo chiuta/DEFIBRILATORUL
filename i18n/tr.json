@@ -1,0 +1,48 @@
+{
+ "tagline": "en yakın defibrilatör",
+ "singular": "Defibrilatör",
+ "fields": {
+  "defibrillator:location": "Nerede",
+  "indoor": "Kapalı alanda",
+  "level": "Kat",
+  "opening_hours": "Saatler",
+  "access": "Erişim",
+  "operator": "İşletmeci",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Yerinde",
+  "missing": "❌ Bulunamadı",
+  "locked": "🔒 Erişilemiyor"
+ },
+ "landing": {
+  "headline": "En yakın defibrilatör nerede?",
+  "lead": "Romanya'da OpenStreetMap'te kayıtlı, herkese açık defibrilatörler. Haritada henüz az sayıda var: eklemeye yardım et.",
+  "cards": [
+   [
+    "❤️",
+    "Tüm ülkede arar",
+    "Yakında yoksa “En yakın” daha uzağa bakar ve mesafeyi gösterir."
+   ],
+   [
+    "📍",
+    "Tam olarak nerede",
+    "Verilerde varsa kat, kapalı alan, saatler ve erişim bilgisi."
+   ]
+  ],
+  "faq": [
+   [
+    "Liste tam mı?",
+    "Hayır. Yalnızca haritaya işlenenleri içerir. Asla 112'yi aramanın yerine kullanma; 112 görevlisi seni yönlendirir."
+   ],
+   [
+    "Eksik olan birini biliyorum.",
+    "Uygulamadan ekle ya da daha iyisi, doğrudan OpenStreetMap'e emergency=defibrillator etiketiyle ekle."
+   ]
+  ]
+ },
+ "notice": "Bilinci kapalı ve normal nefes almıyor mu? ÖNCE 112'yi ara ve göğüs basısına başla. Defibrilatör için başka birini gönder.",
+ "filters": {
+  "h24": "7/24"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "tagline": "la plej proksima malfibriligilo",
+ "singular": "Malfibriligilo",
+ "fields": {
+  "defibrillator:location": "Kie ĝi estas",
+  "indoor": "Endome",
+  "level": "Etaĝo",
+  "opening_hours": "Horaro",
+  "access": "Aliro",
+  "operator": "Funkciiganto",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Ĝi estas tie",
+  "missing": "❌ Ne trovita",
+  "locked": "🔒 Nealirebla"
+ },
+ "landing": {
+  "headline": "Kie estas la plej proksima malfibriligilo?",
+  "lead": "Publikaj malfibriligiloj en Rumanio konataj de OpenStreetMap. Ankoraŭ malmultaj estas sur la mapo: helpu aldoni ilin.",
+  "cards": [
+   [
+    "❤️",
+    "Serĉas tra la tuta lando",
+    "Se nenio estas proksime, „Plej proksima” serĉas pli malproksime kaj montras la distancon."
+   ],
+   [
+    "📍",
+    "Precize kie",
+    "Etaĝo, endome, horaro kaj aliro, kie la datumoj ekzistas."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu la listo estas kompleta?",
+    "Ne. Ĝi enhavas nur tion, kio estis mapigita. Neniam uzu ĝin anstataŭ voki 112, kie la deĵoranto gvidas vin."
+   ],
+   [
+    "Mi konas unu, kiu mankas.",
+    "Aldonu ĝin en la aplikaĵo aŭ, pli bone, rekte en OpenStreetMap kun emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Ĉu iu estas senkonscia kaj ne spiras normale? UNUE voku 112 kaj komencu brustokunpremojn. Sendu iun alian por la malfibriligilo.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

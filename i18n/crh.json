@@ -1,0 +1,48 @@
+{
+ "tagline": "eñ yaqın defibrillâtor",
+ "singular": "Defibrillâtor",
+ "fields": {
+  "defibrillator:location": "Qayda tura",
+  "indoor": "Bina içinde",
+  "level": "Qat",
+  "opening_hours": "İş saatları",
+  "access": "İrişim",
+  "operator": "İşletici",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Anda bar",
+  "missing": "❌ Tapılmadı",
+  "locked": "🔒 İrişip olmay"
+ },
+ "landing": {
+  "headline": "Eñ yaqın defibrillâtor qayda?",
+  "lead": "Romaniyada OpenStreetMap bilgen umumiy defibrillâtorlar. Haritada olar daa az: qoşmağa yardım et.",
+  "cards": [
+   [
+    "❤️",
+    "Bütün memlekette qıdıra",
+    "Yaqında bir şey olmasa, “Eñ yaqını” daa uzaqqa baqa ve mesafeni köstere."
+   ],
+   [
+    "📍",
+    "Tam yeri",
+    "Qat, bina içi, saatlar ve irişim, malümat olğan yerde."
+   ]
+  ],
+  "faq": [
+   [
+    "Cedvel tolumı?",
+    "Yoq. Onda tek haritağa kirsetilgenleri bar. Onı iç bir vaqıt 112-ge telefon etmek yerine qullanma: anda dispetçer saña yol köstere."
+   ],
+   [
+    "Eksik olğan birini bilem.",
+    "Onı programmada qoş yaki, daa yahşısı, doğrudan OpenStreetMap'te emergency=defibrillator etiketinen qoş."
+   ]
+  ]
+ },
+ "notice": "Adam özünde degil ve normal nefes almaymı? EVELÂ 112-ge telefon et ve köküs basuvlarını başla. Defibrillâtor artından başqa birini yolla.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

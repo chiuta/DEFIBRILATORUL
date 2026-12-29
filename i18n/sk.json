@@ -1,0 +1,48 @@
+{
+ "tagline": "najbližší defibrilátor",
+ "singular": "Defibrilátor",
+ "fields": {
+  "defibrillator:location": "Kde sa nachádza",
+  "indoor": "V interiéri",
+  "level": "Poschodie",
+  "opening_hours": "Otváracie hodiny",
+  "access": "Prístup",
+  "operator": "Prevádzkovateľ",
+  "phone": "Telefón"
+ },
+ "reports": {
+  "ok": "✅ Je tam",
+  "missing": "❌ Nenašiel sa",
+  "locked": "🔒 Neprístupný"
+ },
+ "landing": {
+  "headline": "Kde je najbližší defibrilátor?",
+  "lead": "Verejné defibrilátory v Rumunsku, ktoré pozná OpenStreetMap. Na mape ich je zatiaľ málo: pomôž ich doplniť.",
+  "cards": [
+   [
+    "❤️",
+    "Hľadá po celej krajine",
+    "Ak nie je nič blízko, „Najbližšie“ hľadá ďalej a ukáže vzdialenosť."
+   ],
+   [
+    "📍",
+    "Presne kde",
+    "Poschodie, interiér, hodiny a prístup, ak sú tieto údaje k dispozícii."
+   ]
+  ],
+  "faq": [
+   [
+    "Je zoznam úplný?",
+    "Nie. Obsahuje iba to, čo je zmapované. Nikdy ho nepoužívaj namiesto volania na 112, kde ťa operátor navedie."
+   ],
+   [
+    "Viem o jednom, ktorý chýba.",
+    "Pridaj ho v aplikácii alebo, ešte lepšie, priamo v OpenStreetMap so značkou emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Človek je v bezvedomí a nedýcha normálne? NAJPRV volaj 112 a začni stláčať hrudník. Po defibrilátor pošli niekoho iného.",
+ "filters": {
+  "h24": "Nonstop"
+ }
+}

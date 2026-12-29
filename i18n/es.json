@@ -1,0 +1,48 @@
+{
+ "tagline": "el desfibrilador más cercano",
+ "singular": "Desfibrilador",
+ "fields": {
+  "defibrillator:location": "Dónde está",
+  "indoor": "En interior",
+  "level": "Planta",
+  "opening_hours": "Horario",
+  "access": "Acceso",
+  "operator": "Gestor",
+  "phone": "Teléfono"
+ },
+ "reports": {
+  "ok": "✅ Está ahí",
+  "missing": "❌ No lo encuentro",
+  "locked": "🔒 Sin acceso"
+ },
+ "landing": {
+  "headline": "¿Dónde está el desfibrilador más cercano?",
+  "lead": "Desfibriladores públicos de Rumanía que figuran en OpenStreetMap. Todavía hay pocos en el mapa: ayuda a añadirlos.",
+  "cards": [
+   [
+    "❤️",
+    "Busca en todo el país",
+    "Si no hay nada cerca, «Más cercano» busca más lejos y muestra la distancia."
+   ],
+   [
+    "📍",
+    "Dónde exactamente",
+    "Planta, interior, horario y acceso, cuando existen los datos."
+   ]
+  ],
+  "faq": [
+   [
+    "¿La lista está completa?",
+    "No. Solo contiene lo que se ha cartografiado. Nunca la uses en lugar de llamar al 112, donde el operador te guía."
+   ],
+   [
+    "Sé de uno que falta.",
+    "Añádelo en la app o, mejor, directamente en OpenStreetMap con emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "¿Inconsciente y no respira con normalidad? Llama PRIMERO al 112 y empieza las compresiones torácicas. Manda a otra persona a por el desfibrilador.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "tagline": "defibrilatori më i afërt",
+ "singular": "Defibrilator",
+ "fields": {
+  "defibrillator:location": "Ku ndodhet",
+  "indoor": "Brenda",
+  "level": "Kati",
+  "opening_hours": "Orari",
+  "access": "Qasja",
+  "operator": "Operatori",
+  "phone": "Telefoni"
+ },
+ "reports": {
+  "ok": "✅ Është aty",
+  "missing": "❌ S'u gjet",
+  "locked": "🔒 I paqasshëm"
+ },
+ "landing": {
+  "headline": "Ku është defibrilatori më i afërt?",
+  "lead": "Defibrilatorët publikë në Rumani që njihen nga OpenStreetMap. Në hartë ka ende pak: ndihmo t'i shtojmë.",
+  "cards": [
+   [
+    "❤️",
+    "Kërkon në gjithë vendin",
+    "Nëse s'ka asgjë afër, „Më i afërti” kërkon më larg dhe tregon distancën."
+   ],
+   [
+    "📍",
+    "Ku saktësisht",
+    "Kati, brenda, orari dhe qasja, aty ku ka të dhëna."
+   ]
+  ],
+  "faq": [
+   [
+    "A është lista e plotë?",
+    "Jo. Përmban vetëm atë që është hartuar. Mos e përdor kurrë në vend të telefonatës në 112, ku dispeçeri të udhëzon."
+   ],
+   [
+    "Di një që mungon.",
+    "Shtoje në aplikacion ose, më mirë, direkt në OpenStreetMap me emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Pa ndjenja dhe nuk merr frymë normalisht? Telefono 112 SË PARI dhe fillo kompresimet e gjoksit. Dërgo dikë tjetër për defibrilatorin.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

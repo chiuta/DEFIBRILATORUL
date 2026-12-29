@@ -1,0 +1,48 @@
+{
+ "tagline": "il defibrillatore più vicino",
+ "singular": "Defibrillatore",
+ "fields": {
+  "defibrillator:location": "Dove si trova",
+  "indoor": "Al chiuso",
+  "level": "Piano",
+  "opening_hours": "Orari",
+  "access": "Accesso",
+  "operator": "Gestore",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ C’è",
+  "missing": "❌ Non trovato",
+  "locked": "🔒 Non accessibile"
+ },
+ "landing": {
+  "headline": "Dov’è il defibrillatore più vicino?",
+  "lead": "I defibrillatori pubblici in Romania noti a OpenStreetMap. Sulla mappa sono ancora pochi: aiutaci ad aggiungerli.",
+  "cards": [
+   [
+    "❤️",
+    "Cerca in tutto il Paese",
+    "Se non c’è nulla vicino, “Il più vicino” cerca più lontano e mostra la distanza."
+   ],
+   [
+    "📍",
+    "Dove esattamente",
+    "Piano, interno, orari e accesso, dove i dati esistono."
+   ]
+  ],
+  "faq": [
+   [
+    "L’elenco è completo?",
+    "No. Contiene solo ciò che è stato mappato. Non usarlo mai al posto della chiamata al 112, dove l’operatore ti guida."
+   ],
+   [
+    "Ne conosco uno che manca.",
+    "Aggiungilo nell’app o, meglio ancora, direttamente in OpenStreetMap con emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Persona incosciente che non respira normalmente? Chiama PRIMA il 112 e inizia le compressioni toraciche. Manda qualcun altro a prendere il defibrillatore.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

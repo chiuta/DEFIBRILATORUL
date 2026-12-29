@@ -1,0 +1,48 @@
+{
+ "tagline": "o maj paśutno defibrilatori",
+ "singular": "Defibrilatori",
+ "fields": {
+  "defibrillator:location": "Kaj si",
+  "indoor": "Andre",
+  "level": "Etàʒo",
+  "opening_hours": "Programo",
+  "access": "Aresipen",
+  "operator": "Operatori",
+  "phone": "Telefono"
+ },
+ "reports": {
+  "ok": "✅ Si othe",
+  "missing": "❌ Na arakhlem les",
+  "locked": "🔒 Naśti aresel pes"
+ },
+ "landing": {
+  "headline": "Kaj si o maj paśutno defibrilatori?",
+  "lead": "Publikane defibrilatorur ande Rumùnia prinʒarde katar OpenStreetMap. Inke si xari pe harta: aʒutisar te thovas len.",
+  "cards": [
+   [
+    "❤️",
+    "Rodel ande sasto them",
+    "Te naj khanć paśe, „Maj paśutno” rodel maj dur thaj sikavel o duripen."
+   ],
+   [
+    "📍",
+    "Vortă kaj",
+    "Etàʒo, andre, programo thaj aresipen, kaj si datură."
+   ]
+  ],
+  "faq": [
+   [
+    "I lìsta si pherdi?",
+    "Na. Si la numa so sas thodino pe harta. Ńikana na labăr la ando than te akhares 112, kaj o dispećeri sikavel tuqe so te keres."
+   ],
+   [
+    "Ʒanav jekh so falil.",
+    "Thov les ande aplikàcia vaj, maj laććhe, vortă ande OpenStreetMap, emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "O manuś naj les gìndo thaj na lel dihania sar trubul? Akhar ANGLUNES 112 thaj śuru te pićines o kolin. Bićhal avere manuśes pala o defibrilatori.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

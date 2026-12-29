@@ -1,0 +1,48 @@
+{
+ "tagline": "najbliższy defibrylator",
+ "singular": "Defibrylator",
+ "fields": {
+  "defibrillator:location": "Gdzie się znajduje",
+  "indoor": "W budynku",
+  "level": "Piętro",
+  "opening_hours": "Godziny",
+  "access": "Dostęp",
+  "operator": "Operator",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Jest na miejscu",
+  "missing": "❌ Nie znaleziono",
+  "locked": "🔒 Niedostępny"
+ },
+ "landing": {
+  "headline": "Gdzie jest najbliższy defibrylator?",
+  "lead": "Publiczne defibrylatory w Rumunii znane w OpenStreetMap. Na mapie wciąż jest ich mało: pomóż je dodawać.",
+  "cards": [
+   [
+    "❤️",
+    "Szuka w całym kraju",
+    "Jeśli nic nie ma w pobliżu, „Najbliższe” szuka dalej i pokazuje odległość."
+   ],
+   [
+    "📍",
+    "Dokładnie gdzie",
+    "Piętro, budynek, godziny i dostęp, jeśli dane istnieją."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy lista jest kompletna?",
+    "Nie. Zawiera tylko to, co naniesiono na mapę. Nigdy nie używaj jej zamiast telefonu pod 112, gdzie dyspozytor cię pokieruje."
+   ],
+   [
+    "Znam defibrylator, którego brakuje.",
+    "Dodaj go w aplikacji albo, lepiej, bezpośrednio w OpenStreetMap ze znacznikiem emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Osoba nieprzytomna i nie oddycha prawidłowo? NAJPIERW zadzwoń pod 112 i rozpocznij uciskanie klatki piersiowej. Po defibrylator wyślij kogoś innego.",
+ "filters": {
+  "h24": "24/7"
+ }
+}
