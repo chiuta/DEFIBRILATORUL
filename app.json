@@ -7,7 +7,7 @@
   "color": "#c62828",
   "data": "https://chiuta.ro/vatra-date/defibrilatorul/",
   "tag": "vatra-defibrilatorul",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "fields": {
     "defibrillator:location": "Unde se află",
     "indoor": "În interior",
