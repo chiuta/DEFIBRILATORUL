@@ -7,7 +7,7 @@
   "color": "#c62828",
   "data": "https://chiuta.ro/vatra-date/defibrilatorul/",
   "tag": "vatra-defibrilatorul",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "fields": {
     "defibrillator:location": "Unde se află",
     "indoor": "În interior",
@@ -120,6 +120,138 @@
         "h24": "24 h/24"
       },
       "notice": "Inconscient et ne respire pas normalement ? Appelez D’ABORD le 112 et commencez les compressions. Envoyez quelqu’un d’autre chercher le défibrillateur."
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde e cel mai apropiat defibrilator?",
+      "lead": "Defibrilatoarele publice din România cunoscute de OpenStreetMap. Sunt încă puține pe hartă: ajută-ne să le adăugăm.",
+      "cards": [
+        [
+          "❤️",
+          "Caută în toată țara",
+          "Dacă nu e nimic aproape, „Cel mai apropiat” caută mai departe și arată distanța."
+        ],
+        [
+          "📍",
+          "Unde se află exact",
+          "Etaj, interior, program și acces, unde datele există."
+        ]
+      ],
+      "faq": [
+        [
+          "Lista e completă?",
+          "Nu. Conține doar ce a fost cartografiat. Nu te baza pe ea în locul apelului la 112, unde dispecerul te îndrumă."
+        ],
+        [
+          "Știu un defibrilator care lipsește.",
+          "Adaugă-l din aplicație sau, mai bine, direct în OpenStreetMap, cu eticheta emergency=defibrillator."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where is the nearest defibrillator?",
+      "lead": "Public defibrillators in Romania known to OpenStreetMap. There are still few on the map: help add them.",
+      "cards": [
+        [
+          "❤️",
+          "Searches the whole country",
+          "If nothing is close, “Nearest” looks farther and shows the distance."
+        ],
+        [
+          "📍",
+          "Exactly where",
+          "Floor, indoors, hours and access, where the data exists."
+        ]
+      ],
+      "faq": [
+        [
+          "Is the list complete?",
+          "No. It holds only what has been mapped. Never use it instead of calling 112, where the dispatcher guides you."
+        ],
+        [
+          "I know one that is missing.",
+          "Add it in the app or, better, directly in OpenStreetMap with emergency=defibrillator."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol a legközelebbi defibrillátor?",
+      "lead": "Románia OpenStreetMapben ismert nyilvános defibrillátorai. Még kevés van a térképen: segíts hozzáadni őket.",
+      "cards": [
+        [
+          "❤️",
+          "Az egész országban keres",
+          "Ha nincs a közelben, „A legközelebbi” messzebb keres, és mutatja a távolságot."
+        ],
+        [
+          "📍",
+          "Pontosan hol",
+          "Emelet, beltér, nyitvatartás és hozzáférés, ahol van adat."
+        ]
+      ],
+      "faq": [
+        [
+          "Teljes a lista?",
+          "Nem. Csak a feltérképezetteket tartalmazza. Soha ne használd a 112 hívása helyett, a diszpécser segít."
+        ],
+        [
+          "Tudok egy hiányzót.",
+          "Add hozzá az alkalmazásban, vagy inkább közvetlenül az OpenStreetMapben: emergency=defibrillator."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo ist der nächste Defibrillator?",
+      "lead": "Öffentliche Defibrillatoren in Rumänien, die OpenStreetMap kennt. Noch sind es wenige: hilf, sie einzutragen.",
+      "cards": [
+        [
+          "❤️",
+          "Sucht im ganzen Land",
+          "Ist keiner nah, sucht „Am nächsten“ weiter und zeigt die Entfernung."
+        ],
+        [
+          "📍",
+          "Genauer Standort",
+          "Stockwerk, innen, Zeiten und Zugang, soweit bekannt."
+        ]
+      ],
+      "faq": [
+        [
+          "Ist die Liste vollständig?",
+          "Nein. Sie enthält nur Kartiertes. Niemals statt des Notrufs 112 nutzen, die Leitstelle leitet dich an."
+        ],
+        [
+          "Ich kenne einen, der fehlt.",
+          "In der App hinzufügen oder besser direkt in OpenStreetMap mit emergency=defibrillator."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où est le défibrillateur le plus proche ?",
+      "lead": "Les défibrillateurs publics de Roumanie connus d’OpenStreetMap. Ils sont encore peu nombreux : aidez à les ajouter.",
+      "cards": [
+        [
+          "❤️",
+          "Cherche dans tout le pays",
+          "S’il n’y en a pas près, « Le plus proche » cherche plus loin et indique la distance."
+        ],
+        [
+          "📍",
+          "L’emplacement exact",
+          "Étage, intérieur, horaires et accès, quand l’information existe."
+        ]
+      ],
+      "faq": [
+        [
+          "La liste est-elle complète ?",
+          "Non. Elle ne contient que ce qui est cartographié. Elle ne remplace jamais l’appel au 112, où le régulateur vous guide."
+        ],
+        [
+          "J’en connais un qui manque.",
+          "Ajoutez-le dans l’application ou mieux, dans OpenStreetMap avec emergency=defibrillator."
+        ]
+      ]
     }
   }
 }
