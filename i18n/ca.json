@@ -1,0 +1,48 @@
+{
+ "tagline": "el desfibril·lador més proper",
+ "singular": "Desfibril·lador",
+ "fields": {
+  "defibrillator:location": "On és",
+  "indoor": "A l'interior",
+  "level": "Planta",
+  "opening_hours": "Horari",
+  "access": "Accés",
+  "operator": "Operador",
+  "phone": "Telèfon"
+ },
+ "reports": {
+  "ok": "✅ Hi és",
+  "missing": "❌ No l'he trobat",
+  "locked": "🔒 Inaccessible"
+ },
+ "landing": {
+  "headline": "On és el desfibril·lador més proper?",
+  "lead": "Desfibril·ladors públics de Romania coneguts per OpenStreetMap. Encara n'hi ha pocs al mapa: ajudeu a afegir-ne.",
+  "cards": [
+   [
+    "❤️",
+    "Cerca a tot el país",
+    "Si no n'hi ha cap a prop, «El més proper» busca més lluny i mostra la distància."
+   ],
+   [
+    "📍",
+    "On exactament",
+    "Planta, interior, horari i accés, quan hi ha dades."
+   ]
+  ],
+  "faq": [
+   [
+    "La llista és completa?",
+    "No. Només hi ha el que s'ha cartografiat. No l'useu mai en lloc de trucar al 112, on un operador us guiarà."
+   ],
+   [
+    "En conec un que hi falta.",
+    "Afegiu-lo a l'aplicació o, millor, directament a OpenStreetMap amb emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Inconscient i no respira amb normalitat? Truqueu PRIMER al 112 i comenceu les compressions. Envieu algú altre a buscar el desfibril·lador.",
+ "filters": {
+  "h24": "24/7"
+ }
+}
