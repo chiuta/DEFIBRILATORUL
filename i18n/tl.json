@@ -1,0 +1,48 @@
+{
+ "tagline": "ang pinakamalapit na defibrillator",
+ "singular": "Defibrillator",
+ "fields": {
+  "defibrillator:location": "Kung nasaan",
+  "indoor": "Sa loob ng gusali",
+  "level": "Palapag",
+  "opening_hours": "Oras",
+  "access": "Access",
+  "operator": "Operator",
+  "phone": "Telepono"
+ },
+ "reports": {
+  "ok": "✅ Naroon ito",
+  "missing": "❌ Hindi nakita",
+  "locked": "🔒 Hindi maabot"
+ },
+ "landing": {
+  "headline": "Nasaan ang pinakamalapit na defibrillator?",
+  "lead": "Mga pampublikong defibrillator sa Romania na alam ng OpenStreetMap. Kakaunti pa sa mapa: tumulong magdagdag.",
+  "cards": [
+   [
+    "❤️",
+    "Hinahanap ang buong bansa",
+    "Kung walang malapit, mas malayo ang hahanapin ng “Pinakamalapit” at ipapakita ang distansiya."
+   ],
+   [
+    "📍",
+    "Eksaktong kung saan",
+    "Palapag, sa loob, oras at access, kung may datos."
+   ]
+  ],
+  "faq": [
+   [
+    "Kumpleto ba ang listahan?",
+    "Hindi. Ang nai-mapa lang ang laman nito. Huwag itong gamitin kapalit ng pagtawag sa 112, kung saan gagabayan ka ng dispatcher."
+   ],
+   [
+    "May alam akong kulang.",
+    "Idagdag ito sa app o, mas mabuti, direkta sa OpenStreetMap gamit ang emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Walang malay at hindi humihinga nang normal? Tumawag MUNA sa 112 at simulan ang chest compressions. Magpakuha sa iba ng defibrillator.",
+ "filters": {
+  "h24": "24/7"
+ }
+}
