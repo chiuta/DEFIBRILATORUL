@@ -1,0 +1,48 @@
+{
+ "tagline": "máy khử rung tim gần nhất",
+ "singular": "Máy khử rung tim",
+ "fields": {
+  "defibrillator:location": "Đặt ở đâu",
+  "indoor": "Trong nhà",
+  "level": "Tầng",
+  "opening_hours": "Giờ mở cửa",
+  "access": "Lối tiếp cận",
+  "operator": "Đơn vị vận hành",
+  "phone": "Điện thoại"
+ },
+ "reports": {
+  "ok": "✅ Có ở đó",
+  "missing": "❌ Không tìm thấy",
+  "locked": "🔒 Không tiếp cận được"
+ },
+ "landing": {
+  "headline": "Máy khử rung tim gần nhất ở đâu?",
+  "lead": "Máy khử rung tim công cộng ở Romania mà OpenStreetMap biết. Trên bản đồ còn ít: hãy góp thêm.",
+  "cards": [
+   [
+    "❤️",
+    "Tìm khắp cả nước",
+    "Nếu gần đó không có, “Gần nhất” tìm xa hơn và cho biết khoảng cách."
+   ],
+   [
+    "📍",
+    "Chính xác ở đâu",
+    "Tầng, trong nhà, giờ và lối tiếp cận, nếu có dữ liệu."
+   ]
+  ],
+  "faq": [
+   [
+    "Danh sách có đầy đủ không?",
+    "Không. Chỉ có những gì đã được đưa lên bản đồ. Đừng bao giờ dùng thay cho việc gọi 112, nơi điều phối viên sẽ hướng dẫn bạn."
+   ],
+   [
+    "Tôi biết một cái còn thiếu.",
+    "Thêm trong ứng dụng hoặc tốt hơn là trực tiếp trên OpenStreetMap với emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Bất tỉnh và thở không bình thường? Gọi 112 TRƯỚC và bắt đầu ép tim. Nhờ người khác đi lấy máy khử rung tim.",
+ "filters": {
+  "h24": "24/7"
+ }
+}
