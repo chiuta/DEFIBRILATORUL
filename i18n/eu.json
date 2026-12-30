@@ -1,0 +1,48 @@
+{
+ "tagline": "desfibriladore hurbilena",
+ "singular": "Desfibriladorea",
+ "fields": {
+  "defibrillator:location": "Non dagoen",
+  "indoor": "Barruan",
+  "level": "Solairua",
+  "opening_hours": "Ordutegia",
+  "access": "Sarbidea",
+  "operator": "Operadorea",
+  "phone": "Telefonoa"
+ },
+ "reports": {
+  "ok": "✅ Hor dago",
+  "missing": "❌ Ez da aurkitu",
+  "locked": "🔒 Ez dago eskuragarri"
+ },
+ "landing": {
+  "headline": "Non dago desfibriladore hurbilena?",
+  "lead": "OpenStreetMap-ek ezagutzen dituen Errumaniako desfibriladore publikoak. Oraindik gutxi daude mapan: lagundu gehitzen.",
+  "cards": [
+   [
+    "❤️",
+    "Herrialde osoan bilatzen du",
+    "Inguruan ezer ez badago, “Hurbilena” aukerak urrunago bilatzen du eta distantzia erakusten du."
+   ],
+   [
+    "📍",
+    "Zehazki non",
+    "Solairua, barruan, ordutegia eta sarbidea, datuak daudenean."
+   ]
+  ],
+  "faq": [
+   [
+    "Zerrenda osoa da?",
+    "Ez. Mapatu dena baino ez du. Ez erabili inoiz 112ra deitzearen ordez; han operadoreak gidatuko zaitu."
+   ],
+   [
+    "Falta den bat ezagutzen dut.",
+    "Gehitu aplikazioan edo, hobeto, zuzenean OpenStreetMap-en emergency=defibrillator etiketarekin."
+   ]
+  ]
+ },
+ "notice": "Konorterik gabe dago eta ez du normal arnasten? Deitu 112ra LEHENIK eta hasi bularreko konpresioak. Bidali beste norbait desfibriladorearen bila.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

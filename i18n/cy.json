@@ -1,0 +1,48 @@
+{
+ "tagline": "y diffibriliwr agosaf",
+ "singular": "Diffibriliwr",
+ "fields": {
+  "defibrillator:location": "Ble mae",
+  "indoor": "Dan do",
+  "level": "Llawr",
+  "opening_hours": "Oriau",
+  "access": "Mynediad",
+  "operator": "Gweithredwr",
+  "phone": "Ffôn"
+ },
+ "reports": {
+  "ok": "✅ Mae yno",
+  "missing": "❌ Heb ei ganfod",
+  "locked": "🔒 Dim mynediad ato"
+ },
+ "landing": {
+  "headline": "Ble mae'r diffibriliwr agosaf?",
+  "lead": "Diffibrilwyr cyhoeddus yn Rwmania y mae OpenStreetMap yn gwybod amdanynt. Ychydig sydd ar y map o hyd: helpwch i'w hychwanegu.",
+  "cards": [
+   [
+    "❤️",
+    "Yn chwilio'r wlad gyfan",
+    "Os nad oes dim yn agos, mae “Agosaf” yn chwilio'n bellach ac yn dangos y pellter."
+   ],
+   [
+    "📍",
+    "Yn union ble",
+    "Llawr, dan do, oriau a mynediad, lle mae'r data'n bodoli."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'r rhestr yn gyflawn?",
+    "Nac ydy. Dim ond yr hyn sydd wedi'i fapio sydd ynddo. Peidiwch byth â'i ddefnyddio yn lle ffonio 112, lle bydd y gweithredwr yn eich arwain."
+   ],
+   [
+    "Rwy'n gwybod am un sydd ar goll.",
+    "Ychwanegwch ef yn yr ap neu, yn well fyth, yn uniongyrchol yn OpenStreetMap gydag emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Yn anymwybodol a ddim yn anadlu'n normal? Ffoniwch 112 YN GYNTAF a dechreuwch gywasgu'r frest. Anfonwch rywun arall i nôl y diffibriliwr.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

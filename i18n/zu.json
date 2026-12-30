@@ -1,0 +1,48 @@
+{
+ "tagline": "i-defibrillator eseduze kakhulu",
+ "singular": "I-defibrillator",
+ "fields": {
+  "defibrillator:location": "Lapho ikhona",
+  "indoor": "Ngaphakathi kwesakhiwo",
+  "level": "Isitezi",
+  "opening_hours": "Amahora",
+  "access": "Ukufinyelela",
+  "operator": "Umsebenzisi ophethe",
+  "phone": "Ucingo"
+ },
+ "reports": {
+  "ok": "✅ Ikhona",
+  "missing": "❌ Ayitholakalanga",
+  "locked": "🔒 Ayifinyeleleki"
+ },
+ "landing": {
+  "headline": "Ikuphi i-defibrillator eseduze kakhulu?",
+  "lead": "Ama-defibrillator omphakathi aseRomania aziwa yi-OpenStreetMap. Asemancane emephini: siza ukuwangeza.",
+  "cards": [
+   [
+    "❤️",
+    "Isesha izwe lonke",
+    "Uma kungekho lutho eduze, “Eseduze kakhulu” ibheka kude futhi ikubonise ibanga."
+   ],
+   [
+    "📍",
+    "Indawo ngqo",
+    "Isitezi, ukuthi ingaphakathi yini, amahora nokufinyelela, lapho idatha ikhona."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe uhlu luphelele?",
+    "Cha. Iphethe kuphela lokho okufakwe emephini. Ungalokothi uyisebenzise esikhundleni sokushayela u-112, lapho umamukeli wezingcingo ekuqondisa khona."
+   ],
+   [
+    "Ngazi eyodwa eshodayo.",
+    "Yingeze ku-app noma, okungcono nakakhulu, ngqo ku-OpenStreetMap nge-emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Uqulekile futhi akaphefumuli ngokujwayelekile? Shayela u-112 KUQALA bese uqala ukucindezela isifuba. Thuma omunye umuntu ayolanda i-defibrillator.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

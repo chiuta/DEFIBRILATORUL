@@ -1,0 +1,48 @@
+{
+ "tagline": "defibrillator-ka ugu dhow",
+ "singular": "Defibrillator (qalabka wadnaha dib u kiciya)",
+ "fields": {
+  "defibrillator:location": "Meesha uu yaal",
+  "indoor": "Gudaha",
+  "level": "Dabaq",
+  "opening_hours": "Saacadaha",
+  "access": "Gelitaanka",
+  "operator": "Hawlwadeenka",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Halkaas ayuu yaal",
+  "missing": "❌ Lama helin",
+  "locked": "🔒 Lama gaari karo"
+ },
+ "landing": {
+  "headline": "Xaggee yaal defibrillator-ka ugu dhow?",
+  "lead": "Defibrillator-yada dadweynaha ee Romania ee OpenStreetMap ogtahay. Weli wax yar ayaa khariidadda ku jira: gacan ka geyso in lagu daro.",
+  "cards": [
+   [
+    "❤️",
+    "Waxay ka raadisaa dalka oo dhan",
+    "Haddaan waxba dhoweyn, “Ugu dhow” meel fog ayuu ka raadiyaa oo masaafada ayuu muujiyaa."
+   ],
+   [
+    "📍",
+    "Meesha saxda ah",
+    "Dabaqa, gudaha, saacadaha iyo gelitaanka, meesha xogtu jirto."
+   ]
+  ],
+  "faq": [
+   [
+    "Liisku ma dhammaystiran yahay?",
+    "Maya. Wuxuu hayaa kaliya waxa khariidadda lagu daray. Marna ha u isticmaalin beddelka wicitaanka 112, halkaas oo hawlwadeenku ku hagayo."
+   ],
+   [
+    "Mid maqan ayaan aqaannaa.",
+    "Ku dar app-ka ama, ta ka wanaagsan, si toos ah OpenStreetMap ugu dar adigoo isticmaalaya emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Miyir la'aan oo si caadi ah uma neefsanayo? MARKA HORE wac 112 oo bilow riixitaanka laabta. Qof kale u dir inuu keeno defibrillator-ka.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

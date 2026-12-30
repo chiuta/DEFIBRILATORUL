@@ -1,0 +1,48 @@
+{
+ "tagline": "defîbrîlatora herî nêzîk",
+ "singular": "Defîbrîlator",
+ "fields": {
+  "defibrillator:location": "Li ku ye",
+  "indoor": "Di hundir de",
+  "level": "Qat",
+  "opening_hours": "Demjimêr",
+  "access": "Gihîştin",
+  "operator": "Operator",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Li wir e",
+  "missing": "❌ Nehat dîtin",
+  "locked": "🔒 Nayê gihîştin"
+ },
+ "landing": {
+  "headline": "Defîbrîlatora herî nêzîk li ku ye?",
+  "lead": "Defîbrîlatorên giştî yên li Romanyayê yên ku OpenStreetMap dizane. Hîn li ser nexşeyê hindik in: alîkariya zêdekirina wan bike.",
+  "cards": [
+   [
+    "❤️",
+    "Li tevahiya welêt digere",
+    "Heke tiştek nêzîk tune be, “Ya herî nêzîk” dûrtir digere û dûrahiyê nîşan dide."
+   ],
+   [
+    "📍",
+    "Tam li ku",
+    "Qat, hundir, demjimêr û gihîştin, li cihên ku dane hene."
+   ]
+  ],
+  "faq": [
+   [
+    "Lîste temam e?",
+    "Na. Tenê tiştên ku li ser nexşeyê hatine tomarkirin dihewîne. Qet li şûna telefonkirina 112 bi kar neyne; li wir operator rêberiya te dike."
+   ],
+   [
+    "Ez yekê dizanim ku kêm e.",
+    "Wê di sepanê de an, baştir, rasterast di OpenStreetMap de bi emergency=defibrillator zêde bike."
+   ]
+  ]
+ },
+ "notice": "Bêhay e û bi awayekî normal bêhnê nastîne? PÊŞÎ telefonî 112 bike û dest bi pêlkirina singê bike. Kesekî din bişîne pey defîbrîlatorê.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

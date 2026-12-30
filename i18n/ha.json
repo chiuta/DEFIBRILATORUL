@@ -1,0 +1,48 @@
+{
+ "tagline": "defibrillator mafi kusa",
+ "singular": "Defibrillator (na'urar farfaɗo da zuciya)",
+ "fields": {
+  "defibrillator:location": "Inda yake",
+  "indoor": "A cikin gini",
+  "level": "Hawa",
+  "opening_hours": "Lokutan aiki",
+  "access": "Hanyar shiga",
+  "operator": "Mai gudanarwa",
+  "phone": "Waya"
+ },
+ "reports": {
+  "ok": "✅ Yana nan",
+  "missing": "❌ Ba a same shi ba",
+  "locked": "🔒 Ba a iya kaiwa gare shi"
+ },
+ "landing": {
+  "headline": "Ina defibrillator mafi kusa yake?",
+  "lead": "Defibrillator na jama'a a Romania da OpenStreetMap ya sani. Har yanzu kaɗan ne a taswira: taimaka a ƙara su.",
+  "cards": [
+   [
+    "❤️",
+    "Yana bincika dukan ƙasar",
+    "Idan babu abin da ke kusa, “Mafi kusa” zai duba nesa kuma ya nuna tazara."
+   ],
+   [
+    "📍",
+    "Ainihin inda yake",
+    "Hawa, cikin gini, lokutan aiki da hanyar shiga, inda akwai bayanai."
+   ]
+  ],
+  "faq": [
+   [
+    "Shin jerin ya cika?",
+    "A'a. Yana ɗauke da abin da aka riga aka sa a taswira ne kawai. Kada ka taɓa amfani da shi a madadin kiran 112, inda mai karɓar kira zai jagorance ka."
+   ],
+   [
+    "Na san wanda babu shi a nan.",
+    "Ƙara shi a manhajar ko, mafi kyau, kai tsaye a OpenStreetMap da emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Ya suma kuma ba ya numfashi yadda ya kamata? Kira 112 DA FARKO sannan ka fara matsa ƙirji. Aika wani ya ɗauko defibrillator.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

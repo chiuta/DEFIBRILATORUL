@@ -1,0 +1,48 @@
+{
+ "tagline": "ən yaxın defibrillyator",
+ "singular": "Defibrillyator",
+ "fields": {
+  "defibrillator:location": "Harada yerləşir",
+  "indoor": "Bina daxilində",
+  "level": "Mərtəbə",
+  "opening_hours": "İş saatları",
+  "access": "Giriş",
+  "operator": "Operator",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Yerindədir",
+  "missing": "❌ Tapılmadı",
+  "locked": "🔒 Əlçatan deyil"
+ },
+ "landing": {
+  "headline": "Ən yaxın defibrillyator haradadır?",
+  "lead": "Rumıniyada OpenStreetMap-ə məlum olan ictimai defibrillyatorlar. Xəritədə hələ azdırlar: əlavə etməyə kömək edin.",
+  "cards": [
+   [
+    "❤️",
+    "Bütün ölkə üzrə axtarır",
+    "Yaxınlıqda heç nə yoxdursa, “Ən yaxın” daha uzağa baxır və məsafəni göstərir."
+   ],
+   [
+    "📍",
+    "Dəqiq harada",
+    "Mərtəbə, bina daxilində olub-olmaması, iş saatları və giriş, məlumat olduğu yerlərdə."
+   ]
+  ],
+  "faq": [
+   [
+    "Siyahı tamdırmı?",
+    "Xeyr. Burada yalnız xəritəyə salınanlar var. Heç vaxt onu 112-yə zəng etməyin əvəzinə istifadə etməyin; 112-də dispetçer sizə yol göstərir."
+   ],
+   [
+    "Siyahıda olmayan birini tanıyıram.",
+    "Onu tətbiqdə əlavə edin və ya daha yaxşısı, birbaşa OpenStreetMap-də emergency=defibrillator ilə qeyd edin."
+   ]
+  ]
+ },
+ "notice": "Huşsuzdur və normal nəfəs almır? ƏVVƏLCƏ 112-yə zəng edin və döş qəfəsinə basmalara başlayın. Defibrillyatorun dalınca başqa birini göndərin.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

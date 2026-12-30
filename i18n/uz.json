@@ -1,0 +1,48 @@
+{
+ "tagline": "eng yaqin defibrillyator",
+ "singular": "Defibrillyator",
+ "fields": {
+  "defibrillator:location": "Qayerda joylashgan",
+  "indoor": "Bino ichida",
+  "level": "Qavat",
+  "opening_hours": "Ish vaqti",
+  "access": "Kirish imkoni",
+  "operator": "Operator",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Joyida bor",
+  "missing": "❌ Topilmadi",
+  "locked": "🔒 Kirib boʻlmaydi"
+ },
+ "landing": {
+  "headline": "Eng yaqin defibrillyator qayerda?",
+  "lead": "Ruminiyadagi OpenStreetMapʼga maʼlum ommaviy defibrillyatorlar. Xaritada ular hali kam: qoʻshishga yordam bering.",
+  "cards": [
+   [
+    "❤️",
+    "Butun mamlakat boʻyicha qidiradi",
+    "Yaqinda hech narsa boʻlmasa, “Eng yaqini” uzoqroqdan qidiradi va masofani koʻrsatadi."
+   ],
+   [
+    "📍",
+    "Aniq qayerda",
+    "Maʼlumot mavjud boʻlsa: qavat, bino ichidami, ish vaqti va kirish imkoni."
+   ]
+  ],
+  "faq": [
+   [
+    "Roʻyxat toʻliqmi?",
+    "Yoʻq. Unda faqat xaritaga kiritilganlar bor. Hech qachon uni 112 ga qoʻngʻiroq qilish oʻrniga ishlatmang: u yerda dispetcher sizga yoʻl-yoʻriq beradi."
+   ],
+   [
+    "Xaritada yoʻq birini bilaman.",
+    "Uni ilovada yoki, yaxshisi, toʻgʻridan-toʻgʻri OpenStreetMapʼda emergency=defibrillator bilan qoʻshing."
+   ]
+  ]
+ },
+ "notice": "Hushsiz va normal nafas olmayaptimi? AVVAL 112 ga qoʻngʻiroq qiling va koʻkrak qafasini bosishni boshlang. Defibrillyatorga boshqa odamni yuboring.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

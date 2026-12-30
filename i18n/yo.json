@@ -1,0 +1,48 @@
+{
+ "tagline": "ẹ̀rọ defibrillator tó súnmọ́ jù",
+ "singular": "Ẹ̀rọ defibrillator",
+ "fields": {
+  "defibrillator:location": "Ibi tó wà",
+  "indoor": "Nínú ilé",
+  "level": "Àjà ilé",
+  "opening_hours": "Àwọn wákàtí",
+  "access": "Ìwọlé sí i",
+  "operator": "Olùṣàkóso",
+  "phone": "Fóònù"
+ },
+ "reports": {
+  "ok": "✅ Ó wà níbẹ̀",
+  "missing": "❌ A kò rí i",
+  "locked": "🔒 Kò ṣeé dé"
+ },
+ "landing": {
+  "headline": "Níbo ni ẹ̀rọ defibrillator tó súnmọ́ jù wà?",
+  "lead": "Àwọn ẹ̀rọ defibrillator gbangba ní Romania tí OpenStreetMap mọ̀. Díẹ̀ ló ṣì wà lórí máàpù: ran wa lọ́wọ́ láti fi wọ́n kún un.",
+  "cards": [
+   [
+    "❤️",
+    "Ó ń wá káàkiri gbogbo orílẹ̀-èdè",
+    "Tí kò bá sí nǹkan nítòsí, “Tó súnmọ́ jù” yóò wá síwájú sí i yóò sì fi ìjìnnà hàn."
+   ],
+   [
+    "📍",
+    "Ibi pàtó",
+    "Àjà ilé, nínú ilé, wákàtí àti ìwọlé, níbi tí dátà bá wà."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé àkójọ náà pé?",
+    "Rárá. Ohun tí a ti fi sórí máàpù nìkan ló ní. Má ṣe lò ó dípò pípe 112 láé, níbi tí òṣìṣẹ́ pàjáwìrì yóò ti tọ́ ọ sọ́nà."
+   ],
+   [
+    "Mo mọ ọ̀kan tí kò sí níbẹ̀.",
+    "Fi kún un nínú áàpù tàbí, èyí tó dára jù, tààrà nínú OpenStreetMap pẹ̀lú emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Ṣé ẹnìkan dákú tí kò sì mí bó ṣe yẹ? KỌ́KỌ́ pe 112 kí o sì bẹ̀rẹ̀ sí tẹ àyà rẹ̀. Rán ẹlòmíràn lọ mú ẹ̀rọ defibrillator wá.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

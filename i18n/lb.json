@@ -1,0 +1,48 @@
+{
+ "tagline": "den nooste Defibrillator",
+ "singular": "Defibrillator",
+ "fields": {
+  "defibrillator:location": "Wou en ass",
+  "indoor": "Dobannen",
+  "level": "Stack",
+  "opening_hours": "Ëffnungszäiten",
+  "access": "Zougang",
+  "operator": "Bedreiwer",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ En ass do",
+  "missing": "❌ Net fonnt",
+  "locked": "🔒 Net zougänglech"
+ },
+ "landing": {
+  "headline": "Wou ass den nooste Defibrillator?",
+  "lead": "Ëffentlech Defibrillatoren a Rumänien, déi an OpenStreetMap bekannt sinn. Et sinn der nach wéineg op der Kaart: hëlleft, se derbäizesetzen.",
+  "cards": [
+   [
+    "❤️",
+    "Sicht am ganze Land",
+    "Wann näischt an der Géigend ass, sicht „Am nootsten“ méi wäit a weist d'Distanz."
+   ],
+   [
+    "📍",
+    "Genee wou",
+    "Stack, dobannen, Ëffnungszäiten an Zougang, wou et d'Date gëtt."
+   ]
+  ],
+  "faq": [
+   [
+    "Ass d'Lëscht komplett?",
+    "Nee. Hei steet nëmmen dat, wat kartéiert ginn ass. Benotzt dat ni amplaz vun engem Uruff op den 112, wou den Disponent Iech uleet."
+   ],
+   [
+    "Ech kennen een, dee feelt.",
+    "Setzt en an der App derbäi oder, nach besser, direkt an OpenStreetMap mat emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Bewosstlos an otemt net normal? Rufft als ÉISCHT den 112 un a fänkt mat der Häerzmassage un. Schéckt een aneren den Defibrillator sichen.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

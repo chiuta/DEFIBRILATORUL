@@ -1,0 +1,48 @@
+{
+ "tagline": "næsta hjartastuðtæki",
+ "singular": "Hjartastuðtæki",
+ "fields": {
+  "defibrillator:location": "Hvar það er",
+  "indoor": "Innandyra",
+  "level": "Hæð",
+  "opening_hours": "Opnunartími",
+  "access": "Aðgangur",
+  "operator": "Rekstraraðili",
+  "phone": "Sími"
+ },
+ "reports": {
+  "ok": "✅ Það er á staðnum",
+  "missing": "❌ Fannst ekki",
+  "locked": "🔒 Ekki aðgengilegt"
+ },
+ "landing": {
+  "headline": "Hvar er næsta hjartastuðtæki?",
+  "lead": "Hjartastuðtæki fyrir almenning í Rúmeníu sem OpenStreetMap veit um. Enn eru fá á kortinu: hjálpaðu til við að bæta þeim við.",
+  "cards": [
+   [
+    "❤️",
+    "Leitar um allt landið",
+    "Ef ekkert er nálægt leitar „Næsta“ lengra og sýnir fjarlægðina."
+   ],
+   [
+    "📍",
+    "Nákvæmlega hvar",
+    "Hæð, innandyra, opnunartími og aðgangur, þar sem gögnin eru til."
+   ]
+  ],
+  "faq": [
+   [
+    "Er listinn tæmandi?",
+    "Nei. Hér er aðeins það sem búið er að kortleggja. Notaðu það aldrei í staðinn fyrir að hringja í 112, þar sem neyðarvörður leiðbeinir þér."
+   ],
+   [
+    "Ég veit um eitt sem vantar.",
+    "Bættu því við í appinu eða, enn betra, beint í OpenStreetMap með emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Meðvitundarlaus og andar ekki eðlilega? Hringdu FYRST í 112 og byrjaðu hjartahnoð. Sendu einhvern annan eftir hjartastuðtækinu.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

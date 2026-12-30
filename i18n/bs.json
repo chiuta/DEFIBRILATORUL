@@ -1,0 +1,48 @@
+{
+ "tagline": "najbliži defibrilator",
+ "singular": "Defibrilator",
+ "fields": {
+  "defibrillator:location": "Gdje se nalazi",
+  "indoor": "U zatvorenom",
+  "level": "Sprat",
+  "opening_hours": "Radno vrijeme",
+  "access": "Pristup",
+  "operator": "Operator",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Tu je",
+  "missing": "❌ Nije pronađen",
+  "locked": "🔒 Nije dostupan"
+ },
+ "landing": {
+  "headline": "Gdje je najbliži defibrilator?",
+  "lead": "Javni defibrilatori u Rumuniji poznati u OpenStreetMap. Na karti ih je još malo: pomozite da se dodaju.",
+  "cards": [
+   [
+    "❤️",
+    "Pretražuje cijelu zemlju",
+    "Ako ništa nije blizu, „Najbliže“ traži dalje i prikazuje udaljenost."
+   ],
+   [
+    "📍",
+    "Tačno gdje",
+    "Sprat, u zatvorenom, radno vrijeme i pristup, gdje podaci postoje."
+   ]
+  ],
+  "faq": [
+   [
+    "Da li je spisak potpun?",
+    "Ne. Sadrži samo ono što je ucrtano. Nikada ga ne koristite umjesto poziva na 112, gdje vas dispečer vodi."
+   ],
+   [
+    "Znam za jedan koji nedostaje.",
+    "Dodajte ga u aplikaciji ili, još bolje, direktno u OpenStreetMap s oznakom emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Bez svijesti i ne diše normalno? PRVO nazovite 112 i počnite kompresije grudnog koša. Pošaljite nekog drugog po defibrilator.",
+ "filters": {
+  "h24": "24/7"
+ }
+}
