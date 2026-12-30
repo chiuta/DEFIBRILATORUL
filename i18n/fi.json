@@ -1,0 +1,48 @@
+{
+ "tagline": "lähin defibrillaattori",
+ "singular": "Defibrillaattori",
+ "fields": {
+  "defibrillator:location": "Sijaintipaikka",
+  "indoor": "Sisätiloissa",
+  "level": "Kerros",
+  "opening_hours": "Aukioloajat",
+  "access": "Pääsy",
+  "operator": "Ylläpitäjä",
+  "phone": "Puhelin"
+ },
+ "reports": {
+  "ok": "✅ Se on paikallaan",
+  "missing": "❌ Ei löytynyt",
+  "locked": "🔒 Ei saatavilla"
+ },
+ "landing": {
+  "headline": "Missä on lähin defibrillaattori?",
+  "lead": "Romanian julkiset defibrillaattorit, jotka OpenStreetMap tuntee. Niitä on kartalla vielä vähän: auta lisäämään.",
+  "cards": [
+   [
+    "❤️",
+    "Hakee koko maasta",
+    "Jos lähellä ei ole mitään, ”Lähin” etsii kauempaa ja näyttää etäisyyden."
+   ],
+   [
+    "📍",
+    "Tarkka paikka",
+    "Kerros, sisätila, ajat ja pääsy, jos tiedot ovat olemassa."
+   ]
+  ],
+  "faq": [
+   [
+    "Onko luettelo täydellinen?",
+    "Ei. Siinä on vain kartoitetut. Älä koskaan käytä sitä 112-soiton sijaan; hätäkeskus ohjaa sinua."
+   ],
+   [
+    "Tiedän yhden, joka puuttuu.",
+    "Lisää se sovelluksessa tai mieluiten suoraan OpenStreetMapiin tunnisteella emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Tajuton eikä hengitä normaalisti? Soita ENSIN 112 ja aloita paineluelvytys. Lähetä joku muu hakemaan defibrillaattori.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

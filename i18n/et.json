@@ -1,0 +1,48 @@
+{
+ "tagline": "lähim defibrillaator",
+ "singular": "Defibrillaator",
+ "fields": {
+  "defibrillator:location": "Kus see asub",
+  "indoor": "Siseruumis",
+  "level": "Korrus",
+  "opening_hours": "Lahtiolekuajad",
+  "access": "Ligipääs",
+  "operator": "Haldaja",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ On olemas",
+  "missing": "❌ Ei leitud",
+  "locked": "🔒 Pole ligipääsetav"
+ },
+ "landing": {
+  "headline": "Kus on lähim defibrillaator?",
+  "lead": "Rumeenia avalikud defibrillaatorid, mida OpenStreetMap tunneb. Kaardil on neid veel vähe: aita lisada.",
+  "cards": [
+   [
+    "❤️",
+    "Otsib kogu riigist",
+    "Kui läheduses midagi pole, otsib „Lähim” kaugemalt ja näitab vahemaad."
+   ],
+   [
+    "📍",
+    "Täpne asukoht",
+    "Korrus, siseruum, ajad ja ligipääs, kui andmed olemas."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas loend on täielik?",
+    "Ei. Seal on ainult kaardistatu. Ära kunagi kasuta seda 112 helistamise asemel – häirekeskus juhendab sind."
+   ],
+   [
+    "Tean ühte, mis puudub.",
+    "Lisa see rakenduses või veel parem otse OpenStreetMapis märgendiga emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Teadvuseta ega hinga normaalselt? Helista KÕIGEPEALT 112 ja alusta rinnakompressioone. Saada keegi teine defibrillaatori järele.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

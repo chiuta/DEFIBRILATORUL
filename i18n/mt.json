@@ -1,0 +1,48 @@
+{
+ "tagline": "l-eqreb defibrillatur",
+ "singular": "Defibrillatur",
+ "fields": {
+  "defibrillator:location": "Fejn qiegħed",
+  "indoor": "Ġewwa",
+  "level": "Sular",
+  "opening_hours": "Ħinijiet",
+  "access": "Aċċess",
+  "operator": "Operatur",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Qiegħed hemm",
+  "missing": "❌ Ma nstabx",
+  "locked": "🔒 Mhux aċċessibbli"
+ },
+ "landing": {
+  "headline": "Fejn hu l-eqreb defibrillatur?",
+  "lead": "Defibrillaturi pubbliċi fir-Rumanija magħrufa minn OpenStreetMap. Għad hemm ftit fuq il-mappa: għin biex iżżidhom.",
+  "cards": [
+   [
+    "❤️",
+    "Ifittex fil-pajjiż kollu",
+    "Jekk m’hemm xejn qrib, “L-eqreb” ifittex aktar ’il bogħod u juri d-distanza."
+   ],
+   [
+    "📍",
+    "Eżattament fejn",
+    "Sular, ġewwa, ħinijiet u aċċess, fejn teżisti d-data."
+   ]
+  ],
+  "faq": [
+   [
+    "Il-lista kompluta?",
+    "Le. Fiha biss dak li ġie mmappjat. Qatt tużaha minflok ma ċċempel 112, fejn l-operatur jiggwidak."
+   ],
+   [
+    "Naf b’wieħed li nieqes.",
+    "Żidu fl-app jew, aħjar, direttament f’OpenStreetMap b’emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Mitluf minn sensih u ma jieħux nifs normali? L-EWWEL ċempel 112 u ibda l-kompressjonijiet tas-sider. Ibgħat lil ħaddieħor għad-defibrillatur.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

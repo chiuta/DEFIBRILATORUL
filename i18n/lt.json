@@ -1,0 +1,48 @@
+{
+ "tagline": "artimiausias defibriliatorius",
+ "singular": "Defibriliatorius",
+ "fields": {
+  "defibrillator:location": "Kur jis yra",
+  "indoor": "Patalpoje",
+  "level": "Aukštas",
+  "opening_hours": "Darbo laikas",
+  "access": "Priėjimas",
+  "operator": "Operatorius",
+  "phone": "Telefonas"
+ },
+ "reports": {
+  "ok": "✅ Yra vietoje",
+  "missing": "❌ Nerasta",
+  "locked": "🔒 Neprieinama"
+ },
+ "landing": {
+  "headline": "Kur artimiausias defibriliatorius?",
+  "lead": "OpenStreetMap žinomi vieši defibriliatoriai Rumunijoje. Žemėlapyje jų dar mažai: padėkite pridėti.",
+  "cards": [
+   [
+    "❤️",
+    "Ieško visoje šalyje",
+    "Jei netoliese nieko nėra, „Arčiausiai“ ieško toliau ir rodo atstumą."
+   ],
+   [
+    "📍",
+    "Tiksliai kur",
+    "Aukštas, patalpa, laikas ir priėjimas, kur yra duomenys."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar sąrašas pilnas?",
+    "Ne. Jame tik tai, kas sužymėta. Niekada nenaudokite jo vietoj skambučio 112, kur dispečeris jus nukreips."
+   ],
+   [
+    "Žinau vieną, kurio trūksta.",
+    "Pridėkite programėlėje arba, dar geriau, tiesiai OpenStreetMap su emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Be sąmonės ir nekvėpuoja normaliai? PIRMIAUSIA skambinkite 112 ir pradėkite krūtinės paspaudimus. Defibriliatoriaus pasiųskite kitą žmogų.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

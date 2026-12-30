@@ -1,0 +1,48 @@
+{
+ "tagline": "de dichtstbijzijnde AED",
+ "singular": "AED",
+ "fields": {
+  "defibrillator:location": "Waar hij hangt",
+  "indoor": "Binnen",
+  "level": "Verdieping",
+  "opening_hours": "Openingstijden",
+  "access": "Toegang",
+  "operator": "Exploitant",
+  "phone": "Telefoon"
+ },
+ "reports": {
+  "ok": "✅ Hij is er",
+  "missing": "❌ Niet gevonden",
+  "locked": "🔒 Niet toegankelijk"
+ },
+ "landing": {
+  "headline": "Waar is de dichtstbijzijnde AED?",
+  "lead": "Openbare AED’s in Roemenië die OpenStreetMap kent. Er staan er nog weinig op de kaart: help ze toevoegen.",
+  "cards": [
+   [
+    "❤️",
+    "Zoekt in het hele land",
+    "Is er niets dichtbij, dan zoekt „Dichtstbij” verder en toont de afstand."
+   ],
+   [
+    "📍",
+    "Precies waar",
+    "Verdieping, binnen, tijden en toegang, waar de gegevens bestaan."
+   ]
+  ],
+  "faq": [
+   [
+    "Is de lijst compleet?",
+    "Nee. Ze bevat alleen wat in kaart is gebracht. Gebruik ze nooit in plaats van 112 bellen; de meldkamer begeleidt je."
+   ],
+   [
+    "Ik ken er een die ontbreekt.",
+    "Voeg hem toe in de app of liever rechtstreeks in OpenStreetMap met emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Bewusteloos en geen normale ademhaling? Bel EERST 112 en begin met borstcompressies. Stuur iemand anders om de AED.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

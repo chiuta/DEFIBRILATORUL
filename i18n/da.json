@@ -1,0 +1,48 @@
+{
+ "tagline": "den nærmeste hjertestarter",
+ "singular": "Hjertestarter",
+ "fields": {
+  "defibrillator:location": "Hvor den er",
+  "indoor": "Indendørs",
+  "level": "Etage",
+  "opening_hours": "Åbningstider",
+  "access": "Adgang",
+  "operator": "Operatør",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Den er der",
+  "missing": "❌ Ikke fundet",
+  "locked": "🔒 Ikke tilgængelig"
+ },
+ "landing": {
+  "headline": "Hvor er den nærmeste hjertestarter?",
+  "lead": "Offentlige hjertestartere i Rumænien kendt af OpenStreetMap. Der er stadig få på kortet: hjælp med at tilføje dem.",
+  "cards": [
+   [
+    "❤️",
+    "Søger i hele landet",
+    "Er intet tæt på, søger „Nærmeste” længere væk og viser afstanden."
+   ],
+   [
+    "📍",
+    "Præcis hvor",
+    "Etage, indendørs, tider og adgang, hvor data findes."
+   ]
+  ],
+  "faq": [
+   [
+    "Er listen komplet?",
+    "Nej. Den indeholder kun det, der er kortlagt. Brug den aldrig i stedet for at ringe 112, hvor vagtcentralen vejleder dig."
+   ],
+   [
+    "Jeg kender en, der mangler.",
+    "Tilføj den i appen eller, endnu bedre, direkte i OpenStreetMap med emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Bevidstløs og trækker ikke vejret normalt? Ring FØRST 112, og start hjertemassage. Send en anden efter hjertestarteren.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

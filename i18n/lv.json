@@ -1,0 +1,48 @@
+{
+ "tagline": "tuvākais defibrilators",
+ "singular": "Defibrilators",
+ "fields": {
+  "defibrillator:location": "Kur tas atrodas",
+  "indoor": "Telpās",
+  "level": "Stāvs",
+  "opening_hours": "Darba laiks",
+  "access": "Piekļuve",
+  "operator": "Apsaimniekotājs",
+  "phone": "Tālrunis"
+ },
+ "reports": {
+  "ok": "✅ Ir uz vietas",
+  "missing": "❌ Nav atrasts",
+  "locked": "🔒 Nav pieejams"
+ },
+ "landing": {
+  "headline": "Kur ir tuvākais defibrilators?",
+  "lead": "OpenStreetMap zināmie publiskie defibrilatori Rumānijā. Kartē to vēl ir maz: palīdzi pievienot.",
+  "cards": [
+   [
+    "❤️",
+    "Meklē visā valstī",
+    "Ja tuvumā nekā nav, „Tuvākais” meklē tālāk un parāda attālumu."
+   ],
+   [
+    "📍",
+    "Precīzi kur",
+    "Stāvs, telpās, laiki un piekļuve, ja dati ir."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai saraksts ir pilnīgs?",
+    "Nē. Tajā ir tikai kartētais. Nekad neizmanto to zvana uz 112 vietā – dispečers tevi vadīs."
+   ],
+   [
+    "Zinu vienu, kura trūkst.",
+    "Pievieno to lietotnē vai, vēl labāk, tieši OpenStreetMap ar emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Bezsamaņā un neelpo normāli? VISPIRMS zvani 112 un sāc krūškurvja kompresijas. Aizsūti kādu citu pēc defibrilatora.",
+ "filters": {
+  "h24": "24/7"
+ }
+}

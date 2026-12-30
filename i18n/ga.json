@@ -1,0 +1,48 @@
+{
+ "tagline": "an dífhibrileoir is gaire",
+ "singular": "Dífhibrileoir",
+ "fields": {
+  "defibrillator:location": "Cá bhfuil sé",
+  "indoor": "Laistigh",
+  "level": "Urlár",
+  "opening_hours": "Uaireanta",
+  "access": "Rochtain",
+  "operator": "Oibreoir",
+  "phone": "Fón"
+ },
+ "reports": {
+  "ok": "✅ Tá sé ann",
+  "missing": "❌ Níor aimsíodh",
+  "locked": "🔒 Gan rochtain"
+ },
+ "landing": {
+  "headline": "Cá bhfuil an dífhibrileoir is gaire?",
+  "lead": "Dífhibrileoirí poiblí sa Rómáin atá ar eolas ag OpenStreetMap. Is beag díobh atá ar an léarscáil fós: cabhraigh lena gcur leis.",
+  "cards": [
+   [
+    "❤️",
+    "Cuardaíonn sé an tír ar fad",
+    "Mura bhfuil faic in aice láimhe, cuardaíonn “Is gaire” níos faide agus taispeánann sé an t-achar."
+   ],
+   [
+    "📍",
+    "Cá díreach",
+    "Urlár, laistigh, uaireanta agus rochtain, áit a bhfuil na sonraí ann."
+   ]
+  ],
+  "faq": [
+   [
+    "An bhfuil an liosta iomlán?",
+    "Níl. Níl inti ach a bhfuil mapáilte. Ná húsáid riamh í in áit glaoch ar 112, áit a dtreoróidh an seoltóir thú."
+   ],
+   [
+    "Tá a fhios agam faoi cheann atá ar iarraidh.",
+    "Cuir leis san aip é nó, níos fearr fós, go díreach in OpenStreetMap le emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Gan aithne agus gan anáil cheart? Glaoigh ar 112 AR DTÚS agus tosaigh ar chomhbhrúnna cléibhe. Cuir duine eile ag triall ar an dífhibrileoir.",
+ "filters": {
+  "h24": "24/7"
+ }
+}
