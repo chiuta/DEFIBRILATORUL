@@ -1,0 +1,48 @@
+{
+ "tagline": "defibrillator iliyo karibu",
+ "singular": "Defibrillator",
+ "fields": {
+  "defibrillator:location": "Ilipo",
+  "indoor": "Ndani ya jengo",
+  "level": "Ghorofa",
+  "opening_hours": "Saa za kazi",
+  "access": "Ufikiaji",
+  "operator": "Mwendeshaji",
+  "phone": "Simu"
+ },
+ "reports": {
+  "ok": "✅ Ipo",
+  "missing": "❌ Haikupatikana",
+  "locked": "🔒 Haifikiki"
+ },
+ "landing": {
+  "headline": "Defibrillator iliyo karibu iko wapi?",
+  "lead": "Defibrillator za umma nchini Romania zinazojulikana na OpenStreetMap. Bado ni chache kwenye ramani: saidia kuziongeza.",
+  "cards": [
+   [
+    "❤️",
+    "Inatafuta nchi nzima",
+    "Ikiwa hakuna karibu, “Iliyo karibu” inatafuta mbali zaidi na kuonyesha umbali."
+   ],
+   [
+    "📍",
+    "Mahali hasa",
+    "Ghorofa, ndani ya jengo, saa na ufikiaji, pale data ipo."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, orodha ni kamili?",
+    "Hapana. Ina vilivyochorwa kwenye ramani tu. Kamwe usiitumie badala ya kupiga 112, ambapo mpokeaji atakuongoza."
+   ],
+   [
+    "Najua moja inayokosekana.",
+    "Iongeze katika programu au, bora zaidi, moja kwa moja katika OpenStreetMap kwa emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Amezirai na hapumui kawaida? Piga 112 KWANZA na uanze kubana kifua. Mtume mtu mwingine alete defibrillator.",
+ "filters": {
+  "h24": "24/7"
+ }
+}
