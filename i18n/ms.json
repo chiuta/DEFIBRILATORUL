@@ -1,0 +1,48 @@
+{
+ "tagline": "defibrilator terdekat",
+ "singular": "Defibrilator",
+ "fields": {
+  "defibrillator:location": "Di mana letaknya",
+  "indoor": "Dalam bangunan",
+  "level": "Aras",
+  "opening_hours": "Waktu operasi",
+  "access": "Akses",
+  "operator": "Pengendali",
+  "phone": "Telefon"
+ },
+ "reports": {
+  "ok": "✅ Ada di situ",
+  "missing": "❌ Tidak dijumpai",
+  "locked": "🔒 Tidak boleh diakses"
+ },
+ "landing": {
+  "headline": "Di mana defibrilator terdekat?",
+  "lead": "Defibrilator awam di Romania yang diketahui OpenStreetMap. Masih sedikit di peta: bantu tambah.",
+  "cards": [
+   [
+    "❤️",
+    "Cari seluruh negara",
+    "Jika tiada berdekatan, “Terdekat” mencari lebih jauh dan menunjukkan jaraknya."
+   ],
+   [
+    "📍",
+    "Di mana tepatnya",
+    "Aras, dalam bangunan, waktu dan akses, jika data wujud."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah senarai ini lengkap?",
+    "Tidak. Hanya yang telah dipetakan ada di sini. Jangan sekali-kali guna sebagai ganti panggilan 112, di mana operator akan membimbing anda."
+   ],
+   [
+    "Saya tahu satu yang tiada.",
+    "Tambah dalam aplikasi atau lebih baik terus di OpenStreetMap dengan emergency=defibrillator."
+   ]
+  ]
+ },
+ "notice": "Tidak sedar dan tidak bernafas secara normal? Telefon 112 DAHULU dan mulakan tekanan dada. Minta orang lain ambil defibrilator.",
+ "filters": {
+  "h24": "24/7"
+ }
+}
